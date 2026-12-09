@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias | Grupo Alcimar</title>
+    <link rel="shortcut icon" href="img/favicon-ga.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html"><img src="img/logo-ga.png" alt="Logo Grupo Alcimar"> Grupo
+                Alcimar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="noticias.html"
+                            aria-current="page">Noticias</a></li>
+                </ul>
+                <a href="contacto.html" class="btn btn-success"><i class="bi bi-chat-dots"></i> Cotizar envío</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <h1 class="text-uppercase fw-bold text-center">Noticias y avisos</h1>
+        <p class="lead text-center">Novedades del servicio de Grupo Alcimar.</p>
+
+        <section class="mb-5">
+            <ul class="nav nav-tabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="tab-todas" data-bs-toggle="tab" data-bs-target="#panel-todas"
+                        type="button" role="tab" aria-controls="panel-todas" aria-selected="true"><i
+                            class="bi bi-list-ul"></i> Todas</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-servicio" data-bs-toggle="tab" data-bs-target="#panel-servicio"
+                        type="button" role="tab" aria-controls="panel-servicio" aria-selected="false"><i
+                            class="bi bi-truck"></i> Servicio</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-restriccion" data-bs-toggle="tab" data-bs-target="#panel-restriccion"
+                        type="button" role="tab" aria-controls="panel-restriccion" aria-selected="false"><i
+                            class="bi bi-slash-circle"></i> Restricciones</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-demora" data-bs-toggle="tab" data-bs-target="#panel-demora"
+                        type="button" role="tab" aria-controls="panel-demora" aria-selected="false"><i
+                            class="bi bi-clock-history"></i> Demoras</button>
+                </li>
+            </ul>
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="panel-todas" role="tabpanel" aria-labelledby="tab-todas"
+                    tabindex="0">
+                    <div class="mt-3">
+                        <div class="alert alert-success d-flex align-items-center" role="alert"><i
+                                class="bi bi-check-circle-fill me-2"></i>
+                            <div><strong>Servicio:</strong> Salidas diarias a Pucallpa de lunes a sábado.</div>
+                        </div>
+                        <div class="alert alert-danger d-flex align-items-center" role="alert"><i
+                                class="bi bi-exclamation-octagon-fill me-2"></i>
+                            <div><strong>Restricción:</strong> No recibimos mercadería mal embalada.</div>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-center" role="alert"><i
+                                class="bi bi-exclamation-triangle-fill me-2"></i>
+                            <div><strong>Demora:</strong> En estas épocas del año los envíos pueden demorar por los
+                                derrumbes en la selva oriental.</div>
+                        </div>
+                        <div class="alert alert-success d-flex align-items-center" role="alert"><i
+                                class="bi bi-check-circle-fill me-2"></i>
+                            <div><strong>Servicio:</strong> Atendemos cotizaciones por teléfono y desde la página de
+                                contacto.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="panel-servicio" role="tabpanel" aria-labelledby="tab-servicio" tabindex="0">
+                    <div class="mt-3">
+                        <div class="alert alert-success d-flex align-items-center" role="alert"><i
+                                class="bi bi-check-circle-fill me-2"></i>
+                            <div><strong>Servicio:</strong> Salidas diarias a Pucallpa de lunes a sábado.</div>
+                        </div>
+                        <div class="alert alert-success d-flex align-items-center" role="alert"><i
+                                class="bi bi-check-circle-fill me-2"></i>
+                            <div><strong>Servicio:</strong> Atendemos cotizaciones por teléfono y desde la página de
+                                contacto.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="panel-restriccion" role="tabpanel" aria-labelledby="tab-restriccion"
+                    tabindex="0">
+                    <div class="mt-3">
+                        <div class="alert alert-danger d-flex align-items-center" role="alert"><i
+                                class="bi bi-exclamation-octagon-fill me-2"></i>
+                            <div><strong>Restricción:</strong> No recibimos mercadería mal embalada.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="panel-demora" role="tabpanel" aria-labelledby="tab-demora" tabindex="0">
+                    <div class="mt-3">
+                        <div class="alert alert-warning d-flex align-items-center" role="alert"><i
+                                class="bi bi-exclamation-triangle-fill me-2"></i>
+                            <div><strong>Demora:</strong> En estas épocas del año los envíos pueden demorar por los
+                                derrumbes en la selva oriental.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-uppercase fw-bold mb-3"><i class="bi bi-question-circle text-success"></i> Novedades
+                frecuentes</h2>
+            <div class="accordion" id="acordeonFaq">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0"
+                            aria-expanded="true" aria-controls="faq0">¿Desde dónde salen los camiones?</button>
+                    </h3>
+                    <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#acordeonFaq">
+                        <div class="accordion-body">Despachamos desde nuestras dos sedes en Lima: 28 de Julio 1545 y
+                            Unanue.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">¿Cuándo hay salidas a
+                            Pucallpa?</button>
+                    </h3>
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+                        <div class="accordion-body">Tenemos salidas diarias de lunes a sábado.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Qué tipos de camión
+                            tienen?</button>
+                    </h3>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+                        <div class="accordion-body">Camiones Mercedes-Benz, Hino, Scania e International medianos de 2
+                            ejes, grandes de 3 ejes y semitrailers.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Cómo cotizo mi
+                            envío?</button>
+                    </h3>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+                        <div class="accordion-body">Llena el formulario de la página Contacto o llámanos a nuestros
+                            teléfonos de atención.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2"><i class="bi bi-truck"></i> Grupo Alcimar — Transporte de carga al norte y oriente del Perú
+            </p>
+            <p class="mb-3 small"><i class="bi bi-telephone"></i> +51 999 736 956 &nbsp; <i class="bi bi-telephone"></i>
+                +51 979 403 209</p>
+            <a href="index.html" class="btn btn-sm btn-outline-light m-1">Inicio</a>
+            <a href="nosotros.html" class="btn btn-sm btn-outline-light m-1">Nosotros</a>
+            <a href="tienda.html" class="btn btn-sm btn-outline-light m-1">Servicios</a>
+            <a href="contacto.html" class="btn btn-sm btn-outline-light m-1">Contacto</a>
+            <a href="blog.html" class="btn btn-sm btn-outline-light m-1">Blog</a>
+            <a href="noticias.html" class="btn btn-sm btn-outline-light m-1">Noticias</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+        </script>
+
+</body>
+
+</html>
