@@ -1,0 +1,67 @@
+/* Estilos compartidos por las 6 páginas de la Evaluación Integral */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 70px;
+    background-color: #f4f6f5;
+}
+
+.navbar-brand img {
+    height: 40px;
+    margin-right: 6px;
+}
+
+/* Recuadros de contenido */
+.caja-clara {
+    background-color: white;
+    border: 1px solid #dde3df;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.caja-oscura {
+    background-color: #1f2a24;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Iconos circulares de los pilares */
+.icono-pilar {
+    width: 110px;
+    height: 110px;
+    font-size: 55px;
+}
+
+/* Imágenes de tarjetas con la misma altura */
+.foto-tarjeta {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Icono grande de la sección Equipo */
+.avatar {
+    font-size: 90px;
+}
+
+/* Menú lateral del scrollspy */
+.menu-lateral {
+    top: 90px;
+}
+
+section[id] {
+    scroll-margin-top: 90px;
+}
+
+/* La última sección necesita algo de alto para que el scrollspy la marque */
+.seccion-alta {
+    min-height: 55vh;
+}
+
+/* Pie de página */
+.pie {
+    background-color: #212529;
+    color: white;
+}
