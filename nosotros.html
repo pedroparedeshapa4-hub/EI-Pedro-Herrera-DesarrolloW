@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros | Grupo Alcimar</title>
+    <link rel="shortcut icon" href="img/favicon-ga.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menuLateral" data-bs-root-margin="-80px 0px -75%" tabindex="0">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html"><img src="img/logo-ga.png" alt="Logo Grupo Alcimar"> Grupo Alcimar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="nosotros.html" aria-current="page">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+                <a href="contacto.html" class="btn btn-success"><i class="bi bi-chat-dots"></i> Cotizar envío</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <div class="row">
+            <div class="col-12 col-md-3 mb-3">
+                <nav id="menuLateral" class="nav nav-pills flex-column sticky-top menu-lateral caja-clara p-2">
+                    <a class="nav-link" href="#historia"><i class="bi bi-book"></i> Historia</a>
+                    <a class="nav-link" href="#pilares"><i class="bi bi-stars"></i> Pilares</a>
+                    <a class="nav-link" href="#preguntas"><i class="bi bi-question-circle"></i> Información</a>
+                    <a class="nav-link" href="#equipo"><i class="bi bi-people"></i> Equipo</a>
+                </nav>
+            </div>
+
+            <div class="col-12 col-md-9">
+                <section id="historia" class="mb-5">
+                    <h1 class="text-uppercase fw-bold">Nosotros</h1>
+                    <p class="lead">Transporte de carga con experiencia, desde Lima al norte y oriente del Perú.</p>
+                    <div class="row align-items-center g-3">
+                        <div class="col-12 col-md-5 order-md-2">
+                            <img src="img/historia.jpg" class="img-fluid rounded" alt="Sede de Grupo Alcimar con su letrero y camiones">
+                        </div>
+                        <div class="col-12 col-md-7 order-md-1">
+                            <h2 class="h4 fw-bold">Nuestra historia</h2>
+                            <p>Grupo Alcimar es una empresa dedicada al transporte de carga. Con una flota de camiones Mercedes-Benz y choferes capacitados, coordinamos cada salida para que tu mercadería llegue segura y a tiempo.</p>
+                            <p>Contamos con dos sedes de despacho en Lima y salidas diarias a Pucallpa de lunes a sábado.</p>
+                            <a href="contacto.html" class="btn btn-success"><i class="bi bi-envelope"></i> Escríbenos</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="pilares" class="mb-5">
+                    <h2 class="text-uppercase fw-bold text-center mb-4">Nuestros pilares</h2>
+                    <div class="row g-4 text-center">
+                        <div class="col-12 col-md-4">
+                            <div class="icono-pilar rounded-circle bg-success text-white d-inline-flex align-items-center justify-content-center"><i class="bi bi-shield-check"></i></div>
+                            <h3 class="h5 fw-bold mt-3">Seguridad</h3>
+                            <p>Cuidamos tu mercadería en cada tramo del viaje.</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="icono-pilar rounded-circle bg-success text-white d-inline-flex align-items-center justify-content-center"><i class="bi bi-clock-history"></i></div>
+                            <h3 class="h5 fw-bold mt-3">Puntualidad</h3>
+                            <p>Salidas programadas y entregas a tiempo.</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="icono-pilar rounded-circle bg-success text-white d-inline-flex align-items-center justify-content-center"><i class="bi bi-headset"></i></div>
+                            <h3 class="h5 fw-bold mt-3">Atención cercana</h3>
+                            <p>Te acompañamos desde el despacho hasta la entrega.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="preguntas" class="mb-5">
+                    <h2 class="text-uppercase fw-bold mb-3">Más información</h2>
+                    <p>
+                        <button class="btn btn-success m-1" type="button" data-bs-toggle="collapse" data-bs-target="#colMision"
+                            aria-expanded="false" aria-controls="colMision"><i class="bi bi-bullseye"></i> Misión</button>
+                        <button class="btn btn-outline-success m-1" type="button" data-bs-toggle="collapse" data-bs-target="#colVision"
+                            aria-expanded="false" aria-controls="colVision"><i class="bi bi-eye"></i> Visión</button>
+                    </p>
+                    <div class="collapse" id="colMision">
+                        <div class="caja-clara p-3 mb-2">Transportar la carga de nuestros clientes de forma segura, puntual y con un trato cercano.</div>
+                    </div>
+                    <div class="collapse" id="colVision">
+                        <div class="caja-clara p-3">Ser la empresa de transporte de carga de mayor confianza hacia el norte y oriente del Perú.</div>
+                    </div>
+                </section>
+
+                <section id="equipo" class="mb-5 seccion-alta">
+                    <h2 class="text-uppercase fw-bold text-center mb-4">Nuestro equipo</h2>
+                    <div class="row g-3 text-center">
+                        <div class="col-12 col-md-6">
+                            <div class="caja-clara p-4 h-100">
+                                <i class="bi bi-person-circle text-success avatar"></i>
+                                <h3 class="h5 fw-bold mt-2">María Quispe</h3>
+                                <p class="text-secondary mb-0">Coordinadora de despacho</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="caja-clara p-4 h-100">
+                                <i class="bi bi-person-circle text-success avatar"></i>
+                                <h3 class="h5 fw-bold mt-2">Luis Ramírez</h3>
+                                <p class="text-secondary mb-0">Atención al cliente</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2"><i class="bi bi-truck"></i> Grupo Alcimar — Transporte de carga al norte y oriente del Perú</p>
+            <p class="mb-3 small"><i class="bi bi-telephone"></i> +51 999 736 956 &nbsp; <i class="bi bi-telephone"></i> +51 979 403 209</p>
+            <a href="index.html" class="btn btn-sm btn-outline-light m-1">Inicio</a>
+            <a href="nosotros.html" class="btn btn-sm btn-outline-light m-1">Nosotros</a>
+            <a href="tienda.html" class="btn btn-sm btn-outline-light m-1">Servicios</a>
+            <a href="contacto.html" class="btn btn-sm btn-outline-light m-1">Contacto</a>
+            <a href="blog.html" class="btn btn-sm btn-outline-light m-1">Blog</a>
+            <a href="noticias.html" class="btn btn-sm btn-outline-light m-1">Noticias</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+    </script>
+
+</body>
+</html>
