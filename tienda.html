@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de servicios | Grupo Alcimar</title>
+    <link rel="shortcut icon" href="img/favicon-ga.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html"><img src="img/logo-ga.png" alt="Logo Grupo Alcimar"> Grupo Alcimar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tienda.html" aria-current="page">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+                <a href="contacto.html" class="btn btn-success"><i class="bi bi-chat-dots"></i> Cotizar envío</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <h1 class="text-uppercase fw-bold text-center">Tipos de servicios que ofrecemos</h1>
+        <p class="lead text-center">Conoce nuestros camiones y los servicios de transporte que ofrecemos.
+            <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="popover" data-bs-placement="bottom"
+                data-bs-title="¿Cómo funciona?" data-bs-content="Elige una opción, revisa su ficha y cotiza desde la página Contacto.">
+                <i class="bi bi-question-circle"></i> Ayuda</button>
+        </p>
+
+        <ul class="nav nav-tabs justify-content-center" id="pestanias" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tab-camiones" data-bs-toggle="tab" data-bs-target="#panel-camiones" type="button" role="tab"
+                    aria-controls="panel-camiones" aria-selected="true"><i class="bi bi-truck"></i> Camiones</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab-servicios" data-bs-toggle="tab" data-bs-target="#panel-servicios" type="button" role="tab"
+                    aria-controls="panel-servicios" aria-selected="false"><i class="bi bi-box-seam"></i> Tipos de carga</button>
+            </li>
+        </ul>
+        <div class="tab-content">
+            <div class="tab-pane fade show active" id="panel-camiones" role="tabpanel" aria-labelledby="tab-camiones" tabindex="0">
+                <div class="row g-4 mt-1">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="img/camion2ejes.gif" class="card-img-top foto-tarjeta" alt="Camión Mercedes-Benz de 2 ejes de Alcimar en movimiento">
+                            <div class="card-body text-center">
+                                <h3 class="h5 fw-bold">Mediano (2 ejes)</h3>
+                                <p class="card-text">Ideal para encomiendas y carga mediana hacia el oriente.</p>
+                                <button type="button" class="btn btn-success m-1" data-bs-toggle="modal" data-bs-target="#modalc0">Ver ficha</button>
+                                <button type="button" class="btn btn-outline-secondary m-1" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" data-bs-title="Cotiza este servicio en Contacto"><i class="bi bi-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="img/camion3ejes.gif" class="card-img-top foto-tarjeta" alt="Camión Mercedes-Benz de 3 ejes de Alcimar entrando a la sede">
+                            <div class="card-body text-center">
+                                <h3 class="h5 fw-bold">Grande (3 ejes)</h3>
+                                <p class="card-text">Mayor volumen de carga para tus envíos regulares.</p>
+                                <button type="button" class="btn btn-primary m-1" data-bs-toggle="modal" data-bs-target="#modalc1">Ver ficha</button>
+                                <button type="button" class="btn btn-outline-secondary m-1" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" data-bs-title="Cotiza este servicio en Contacto"><i class="bi bi-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="img/semitrailer.gif" class="card-img-top foto-tarjeta" alt="Semitrailer de Alcimar con el logo en movimiento">
+                            <div class="card-body text-center">
+                                <h3 class="h5 fw-bold">Semitrailer</h3>
+                                <p class="card-text">Para cargas voluminosas y salidas programadas.</p>
+                                <button type="button" class="btn btn-warning m-1" data-bs-toggle="modal" data-bs-target="#modalc2">Ver ficha</button>
+                                <button type="button" class="btn btn-outline-secondary m-1" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" data-bs-title="Cotiza este servicio en Contacto"><i class="bi bi-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="panel-servicios" role="tabpanel" aria-labelledby="tab-servicios" tabindex="0">
+                <div class="row g-4 mt-1">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="img/general.gif" class="card-img-top foto-tarjeta" alt="Mercadería y encomiendas embaladas listas para cargar">
+                            <div class="card-body text-center">
+                                <h3 class="h5 fw-bold">Mercancía en general</h3>
+                                <p class="card-text">Transportamos tu mercadería y encomiendas desde Lima al norte y oriente del Perú.</p>
+                                <button type="button" class="btn btn-success m-1" data-bs-toggle="modal" data-bs-target="#modals0">Ver ficha</button>
+                                <button type="button" class="btn btn-outline-secondary m-1" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" data-bs-title="Cotiza este servicio en Contacto"><i class="bi bi-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="img/residuos.jpg" class="card-img-top foto-tarjeta" alt="Bidones azules cargados en un camión de Alcimar">
+                            <div class="card-body text-center">
+                                <h3 class="h5 fw-bold">Residuos peligrosos</h3>
+                                <p class="card-text">Camiones con permisos y revisión técnica para el transporte de residuos peligrosos.</p>
+                                <button type="button" class="btn btn-danger m-1" data-bs-toggle="modal" data-bs-target="#modals1">Ver ficha</button>
+                                <button type="button" class="btn btn-outline-secondary m-1" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" data-bs-title="Cotiza este servicio en Contacto"><i class="bi bi-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="img/corporativa.gif" class="card-img-top foto-tarjeta" alt="Montacargas cargando cajas paletizadas en un camión de Alcimar">
+                            <div class="card-body text-center">
+                                <h3 class="h5 fw-bold">Mercancía corporativa</h3>
+                                <p class="card-text">Transporte de carga para empresas, con coordinación y salidas programadas.</p>
+                                <button type="button" class="btn btn-primary m-1" data-bs-toggle="modal" data-bs-target="#modals2">Ver ficha</button>
+                                <button type="button" class="btn btn-outline-secondary m-1" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" data-bs-title="Cotiza este servicio en Contacto"><i class="bi bi-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="modalc0" tabindex="-1" aria-labelledby="tituloc0" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloc0">Mediano (2 ejes)</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="img/camion2ejes.gif" class="img-fluid rounded mb-3 w-100" alt="Camión Mercedes-Benz de 2 ejes de Alcimar en movimiento">
+                    <p>Ideal para encomiendas y carga mediana hacia el oriente.</p>
+                    <ul>
+                        <li>Salidas desde Lima (sedes 28 de Julio y Unanue).</li>
+                        <li>Camiones Mercedes-Benz con choferes capacitados.</li>
+                        <li>Cotización sin compromiso.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalc1" tabindex="-1" aria-labelledby="tituloc1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloc1">Grande (3 ejes)</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="img/camion3ejes.gif" class="img-fluid rounded mb-3 w-100" alt="Camión Mercedes-Benz de 3 ejes de Alcimar entrando a la sede">
+                    <p>Mayor volumen de carga para tus envíos regulares.</p>
+                    <ul>
+                        <li>Salidas desde Lima (sedes 28 de Julio y Unanue).</li>
+                        <li>Camiones Mercedes-Benz con choferes capacitados.</li>
+                        <li>Cotización sin compromiso.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalc2" tabindex="-1" aria-labelledby="tituloc2" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloc2">Semitrailer</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="img/semitrailer.gif" class="img-fluid rounded mb-3 w-100" alt="Semitrailer de Alcimar con el logo en movimiento">
+                    <p>Para cargas voluminosas y salidas programadas.</p>
+                    <ul>
+                        <li>Salidas desde Lima (sedes 28 de Julio y Unanue).</li>
+                        <li>Camiones Mercedes-Benz con choferes capacitados.</li>
+                        <li>Cotización sin compromiso.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modals0" tabindex="-1" aria-labelledby="titulos0" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="titulos0">Mercancía en general</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="img/general.gif" class="img-fluid rounded mb-3 w-100" alt="Mercadería y encomiendas embaladas listas para cargar">
+                    <p>Transportamos tu mercadería y encomiendas desde Lima al norte y oriente del Perú.</p>
+                    <ul>
+                        <li>Carga y encomiendas urgentes a todo el Perú.</li>
+                        <li>Salidas diarias a Pucallpa de lunes a sábado.</li>
+                        <li>Camiones Mercedes-Benz con choferes capacitados.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modals1" tabindex="-1" aria-labelledby="titulos1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="titulos1">Residuos peligrosos</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="img/residuos.jpg" class="img-fluid rounded mb-3 w-100" alt="Bidones azules cargados en un camión de Alcimar">
+                    <p>Camiones con permisos y revisión técnica para el transporte de residuos peligrosos.</p>
+                    <ul>
+                        <li>Camiones con permisos para residuos peligrosos.</li>
+                        <li>Revisión técnica vigente para residuos peligrosos.</li>
+                        <li>Choferes capacitados y carga bien asegurada.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modals2" tabindex="-1" aria-labelledby="titulos2" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="titulos2">Mercancía corporativa</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="img/corporativa.gif" class="img-fluid rounded mb-3 w-100" alt="Montacargas cargando cajas paletizadas en un camión de Alcimar">
+                    <p>Transporte de carga para empresas, con coordinación y salidas programadas.</p>
+                    <ul>
+                        <li>Atención a empresas con coordinación de despacho.</li>
+                        <li>Empresas que confían en nosotros: Puratos, Confiteca y Dos Cerritos.</li>
+                        <li>Salidas programadas desde nuestras sedes en Lima.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="pie text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2"><i class="bi bi-truck"></i> Grupo Alcimar — Transporte de carga al norte y oriente del Perú</p>
+            <p class="mb-3 small"><i class="bi bi-telephone"></i> +51 999 736 956 &nbsp; <i class="bi bi-telephone"></i> +51 979 403 209</p>
+            <a href="index.html" class="btn btn-sm btn-outline-light m-1">Inicio</a>
+            <a href="nosotros.html" class="btn btn-sm btn-outline-light m-1">Nosotros</a>
+            <a href="tienda.html" class="btn btn-sm btn-outline-light m-1">Servicios</a>
+            <a href="contacto.html" class="btn btn-sm btn-outline-light m-1">Contacto</a>
+            <a href="blog.html" class="btn btn-sm btn-outline-light m-1">Blog</a>
+            <a href="noticias.html" class="btn btn-sm btn-outline-light m-1">Noticias</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+    </script>
+    <script>
+        // Activa los tooltips y popovers
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el))
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(el => new bootstrap.Popover(el))
+    </script>
+</body>
+</html>
