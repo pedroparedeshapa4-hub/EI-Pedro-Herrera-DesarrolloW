@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Grupo Alcimar</title>
+    <link rel="shortcut icon" href="img/favicon-ga.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html"><img src="img/logo-ga.png" alt="Logo Grupo Alcimar"> Grupo Alcimar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html" aria-current="page">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+                <a href="contacto.html" class="btn btn-success"><i class="bi bi-chat-dots"></i> Cotizar envío</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <h1 class="text-uppercase fw-bold text-center">Contacto</h1>
+        <p class="lead text-center">Cuéntanos qué necesitas enviar y te responderemos.</p>
+        <div class="row g-4">
+            <div class="col-12 col-lg-7 order-lg-1">
+                <form id="formContacto" class="caja-clara p-4 needs-validation" novalidate>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold" for="nombre">Nombre completo</label>
+                        <input type="text" class="form-control" id="nombre" required minlength="3" placeholder="Tu nombre">
+                        <div class="invalid-feedback">Escribe tu nombre (mínimo 3 letras).</div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold" for="correo">Correo electrónico</label>
+                        <input type="email" class="form-control" id="correo" required placeholder="nombre@correo.com">
+                        <div class="invalid-feedback">Escribe un correo válido.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold" for="celular">Celular</label>
+                        <button type="button" class="btn btn-sm btn-outline-success ms-1" data-bs-toggle="popover" data-bs-placement="right"
+                            data-bs-title="Ayuda" data-bs-content="Escribe solo números, sin espacios ni el código del país."><i class="bi bi-question-circle"></i></button>
+                        <input type="tel" class="form-control" id="celular" required pattern="[0-9]{{9}}" placeholder="999999999">
+                        <div class="invalid-feedback">El celular debe tener 9 dígitos.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold" for="destino">Destino</label>
+                        <select class="form-select" id="destino" required>
+                            <option value="">Elige un destino</option>
+                            <option>Pucallpa</option>
+                            <option>Tarapoto</option>
+                            <option>Iquitos</option>
+                            <option>Otro destino</option>
+                        </select>
+                        <div class="invalid-feedback">Selecciona un destino.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold" for="mensaje">Mensaje</label>
+                        <button type="button" class="btn btn-sm btn-outline-success ms-1" data-bs-toggle="popover" data-bs-placement="right"
+                            data-bs-title="Ayuda" data-bs-content="Indica qué vas a enviar, el peso aproximado y desde qué sede."><i class="bi bi-question-circle"></i></button>
+                        <textarea class="form-control" id="mensaje" rows="4" required minlength="10" placeholder="Describe tu carga"></textarea>
+                        <div class="invalid-feedback">Cuéntanos tu carga (mínimo 10 caracteres).</div>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" id="terminos" required>
+                        <label class="form-check-label" for="terminos">Acepto que me contacten por mi consulta.</label>
+                        <div class="invalid-feedback">Debes aceptar para enviar.</div>
+                    </div>
+                    <button type="submit" class="btn btn-success"><i class="bi bi-send"></i> Enviar</button>
+                    <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+                </form>
+            </div>
+
+            <div class="col-12 col-lg-5 order-lg-2">
+                <div class="caja-clara p-4 mb-3">
+                    <h2 class="h5 fw-bold">Datos de atención</h2>
+                    <p class="mb-2"><i class="bi bi-geo-alt text-success"></i> Sedes en Lima: 28 de Julio y Unanue</p>
+                    <p class="mb-2"><i class="bi bi-telephone text-success"></i> +51 999 736 956</p>
+                    <p class="mb-2"><i class="bi bi-telephone text-success"></i> +51 979 403 209</p>
+                    <p class="mb-2"><i class="bi bi-tiktok text-success"></i> @alcimar.cargo</p>
+                    <p class="mb-0"><i class="bi bi-clock text-success"></i> Salidas a Pucallpa de lunes a sábado</p>
+                </div>
+                <div class="caja-clara p-3 mb-3">
+                    <h2 class="h5 fw-bold"><i class="bi bi-calendar-week text-success"></i> Horario de atención</h2>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover mb-0">
+                            <thead class="table-success">
+                                <tr><th>Día</th><th>Atención</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Lunes a viernes</td><td>8:00 a.m. – 6:00 p.m.</td></tr>
+                                <tr><td>Sábado</td><td>8:00 a.m. – 1:00 p.m.</td></tr>
+                                <tr><td>Domingo</td><td>Cerrado</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <img src="img/contacto.jpg" class="img-fluid rounded" alt="Camión de Grupo Alcimar en la carretera">
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="modalEnviado" tabindex="-1" aria-labelledby="tituloEnviado" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloEnviado"><i class="bi bi-check-circle text-success"></i> Mensaje enviado</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">Gracias por escribirnos. Te responderemos lo antes posible.</div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="pie text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2"><i class="bi bi-truck"></i> Grupo Alcimar — Transporte de carga al norte y oriente del Perú</p>
+            <p class="mb-3 small"><i class="bi bi-telephone"></i> +51 999 736 956 &nbsp; <i class="bi bi-telephone"></i> +51 979 403 209</p>
+            <a href="index.html" class="btn btn-sm btn-outline-light m-1">Inicio</a>
+            <a href="nosotros.html" class="btn btn-sm btn-outline-light m-1">Nosotros</a>
+            <a href="tienda.html" class="btn btn-sm btn-outline-light m-1">Servicios</a>
+            <a href="contacto.html" class="btn btn-sm btn-outline-light m-1">Contacto</a>
+            <a href="blog.html" class="btn btn-sm btn-outline-light m-1">Blog</a>
+            <a href="noticias.html" class="btn btn-sm btn-outline-light m-1">Noticias</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+    </script>
+    <script>
+        // Activa los tooltips y popovers
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el))
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(el => new bootstrap.Popover(el))
+
+        // Validación de Bootstrap y modal de confirmación
+        const formulario = document.getElementById('formContacto')
+        const modalEnviado = new bootstrap.Modal(document.getElementById('modalEnviado'))
+        formulario.addEventListener('submit', function (event) {
+            event.preventDefault()
+            if (formulario.checkValidity()) {
+                modalEnviado.show()
+                formulario.reset()
+                formulario.classList.remove('was-validated')
+            } else {
+                event.stopPropagation()
+                formulario.classList.add('was-validated')
+            }
+        })
+    </script>
+</body>
+</html>
